@@ -1,8 +1,23 @@
-let numero = Number(prompt("Digite um número:"));
-let resultado = "";
+let menu = true;
+let resposta = 0;
 
-for (let i = 1; i <= 10; i++) {
-    resultado += `${numero} x ${i} = ${numero * i}\n`;
+while(menu == true) {
+    resposta = Number(prompt("(1) inserir produto\n(2) Listar produtos\n(3) Sair"));
+    switch (resposta) {
+        case 1:
+            alert("Voce escolheu adicionar um produto.")
+            resposta = 0
+            breack;
+        case 2:
+            alert("Voce escolheu listar os produtos.")
+            resposta = 0
+            breack;
+        case 3:
+            menu = false
+            breack;
+        default:
+            alert("Voce não escolheu uma opção válida.")
+            breack; 
+        
+    }
 }
-
-alert(resultado);
