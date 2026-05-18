@@ -1,9 +1,8 @@
-let mensagem = "";
-let soma = 0;
+let numero = Number(prompt("Digite um número:"));
+let resultado = "";
 
-for (let i = i = 1; i <= 10; i++) {
-    soma = soma + i
-    mensagem = mensagem + (`${soma - i} + ${i} = ${soma};`)
+for (let i = 1; i <= 10; i++) {
+    resultado += `${numero} x ${i} = ${numero * i}\n`;
 }
 
-alert(mensagem); 
+alert(resultado);
